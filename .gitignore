@@ -35,6 +35,15 @@ bower_components
 # node-waf configuration
 .lock-wscript
 
+# folder IA
+.claude
+.github
+
+#Visual studio
+.vs
+.bin
+.obj
+
 # Compiled binary addons (https://nodejs.org/api/addons.html)
 build/Release
 
